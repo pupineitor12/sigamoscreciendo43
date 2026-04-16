@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sigamos Creciendo | Participación y Construcción Colectiva</title>
+  <meta name="description" content="Un espacio de participación política y construcción colectiva liderado por Sergio Caballero en Esteban Echeverría.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Sigamos<span>Creciendo</span></div>
+    <nav>
+      <ul>
+        <li><a href="#quienes-somos">¿Quiénes somos?</a></li>
+        <li><a href="#vision">Nuestra Visión</a></li>
+        <li><a href="#actividades">Compromiso</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#contacto">Sumate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <img src="./hero-bg.png" alt="Comunidad moderna iluminada" class="hero-bg" aria-hidden="true">
+    <div class="hero-content">
+      <div class="hero-tag">Esteban Echeverría</div>
+      <h1>Un espacio de participación y construcción colectiva</h1>
+      <p>Somos una organización política que promueve la participación activa de la comunidad, el debate y la formación política desde una mirada comprometida con la realidad social del país.</p>
+      <a href="#contacto" class="btn btn-primary">Sumate hoy</a>
+    </div>
+  </section>
+
+  <!-- ¿Quiénes Somos? -->
+  <section id="quienes-somos">
+    <h2 class="section-title">¿Quiénes somos?</h2>
+    <p class="section-subtitle">Conocé nuestra historia y nuestros valores</p>
+    
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">🏛️</div>
+        <h3>Liderazgo y Experiencia</h3>
+        <p>Este espacio está liderado por <strong>Sergio Caballero</strong>, ex concejal (MC) de Esteban Echeverría y ex congresal provincial del Partido Justicialista.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">✌🏼</div>
+        <h3>Identidad Peronista</h3>
+        <p>Nos identificamos con los valores del peronismo, trabajando firmemente por una sociedad más justa, inclusiva y con oportunidades reales para todos y todas.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤝</div>
+        <h3>Nuestro Diferenciador</h3>
+        <p>Nos distingue la <strong>integración horizontal y el debate intergeneracional</strong>. Jóvenes y adultos construyen a la par, priorizando el bienestar de los vecinos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nuestra Visión -->
+  <section class="vision-section" id="vision">
+    <h2 class="section-title">Nuestra Visión</h2>
+    <p class="vision-text">Creemos en la necesidad de fortalecer el peronismo como herramienta política para transformar la realidad de nuestro país.</p>
+    <br><br>
+    <p class="vision-text" style="font-size: 1.2rem; opacity: 0.9;">Nuestro mayor objetivo es contribuir a recuperar instituciones con plena <strong>justicia social y representatividad</strong>, devolviendo el protagonismo al pueblo.</p>
+  </section>
+
+  <!-- ¿Qué hacemos? (Con Imágenes Proporcionadas) -->
+  <section id="actividades">
+    <h2 class="section-title">Nuestras Acciones Comunitarias</h2>
+    <p class="section-subtitle">Organización, debate y acompañamiento constante en Esteban Echeverría</p>
+    <div class="grid">
+      <div class="card image-card">
+        <div class="card-img-wrapper">
+          <img src="./img/foto1.jpg" alt="Organización Sigamos Creciendo">
+        </div>
+        <div class="card-body">
+          <h3>Celebrando en Comunidad</h3>
+          <p>Hoy celebramos un nuevo aniversario de nuestro distrito acompañando a la secretaria de gobierno Valeria Bellizzi, apostando por la unidad de los vecinos.</p>
+        </div>
+      </div>
+      
+      <div class="card image-card">
+        <div class="card-img-wrapper">
+          <img src="./img/foto2.jpg" alt="Encuentro Día de la Mujer">
+        </div>
+        <div class="card-body">
+          <h3>Participación Femenina</h3>
+          <p>En el marco del Día Internacional de la Mujer, nos reunimos con las compañeras de Sigamos Creciendo para recordar esta fecha tan importante del 8 de marzo que es símbolo de lucha.</p>
+        </div>
+      </div>
+      
+      <div class="card image-card">
+        <div class="card-img-wrapper">
+          <img src="./img/foto3.jpg" alt="Periodo legislativo">
+        </div>
+        <div class="card-body">
+          <h3>Compromiso Institucional</h3>
+          <p>O cuando participamos del inicio de un nuevo periodo legislativo en nuestro distrito acompañando al intendente Fernando Gray a la secretaria de gobierno Valeria Bellizzi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz del Peronismo -->
+  <section class="quiz-section" id="quiz">
+    <div class="quiz-container" id="quiz-container">
+      <h2 style="font-family:'Outfit'; font-size:2rem; margin-bottom: 0.5rem;">Quiz del Peronismo ✌🏼</h2>
+      <p style="color:var(--text-secondary); margin-bottom:2.5rem;">¿Qué tan convencido estás? Respondé estas 3 rápidas preguntas y sumate a la transformación.</p>
+      
+      <div id="quiz-block">
+        <div class="quiz-question" id="question-text">¿Querés que vuelva el peronismo?</div>
+        <div class="quiz-options" id="options-container">
+          <!-- Opciones llenadas por JS -->
+        </div>
+      </div>
+      
+      <div class="quiz-result" id="quiz-result">
+        ¡Excelente compañero/a! El peronismo es la única fuerza capaz de garantizar justicia social. ¡Sumate a Sigamos Creciendo para militar esta vuelta! 🎉
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contact-section" id="contacto">
+    <h2 class="section-title">Sumate al Equipo</h2>
+    <p class="section-subtitle">Invitamos a todas las personas interesadas en la transformación social de Esteban Echeverría</p>
+    <div class="card contact-card">
+      <h3 style="margin-bottom: 2rem;">¿Listo para empezar?</h3>
+      <p style="margin-bottom: 1rem;">📍 <strong>Zona:</strong> Esteban Echeverría y alrededores</p>
+      <p style="margin-bottom: 2rem;">📩 <strong>Contacto:</strong> Para más información, escribinos ahora.</p>
+      <a href="#" class="btn btn-primary">Contactarnos por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sigamos Creciendo. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Quiz Logic
+    const quizData = [
+      {
+        question: "¿Querés que vuelva el peronismo al mando del país?",
+        options: ["Sí, para recuperar conquistas", "Totalmente, es la única salida", "Nunca me fui del movimiento"]
+      },
+      {
+        question: "¿Qué bandera considerás más importante para la etapa que viene?",
+        options: ["La Justicia Social", "La Independencia Económica", "La Soberanía Política", "Las tres son innegociables"]
+      },
+      {
+        question: "¿Estás listo/a para organizarte y participar en Esteban Echeverría?",
+        options: ["Sí, quiero involucrarme ahora", "Quiero ir a escuchar y debatir", "Me sumo para aportar desde mi lugar"]
+      }
+    ];
+
+    let currentQuestion = 0;
+    const questionText = document.getElementById("question-text");
+    const optionsContainer = document.getElementById("options-container");
+    const quizBlock = document.getElementById("quiz-block");
+    const quizResult = document.getElementById("quiz-result");
+
+    function loadQuestion() {
+      const q = quizData[currentQuestion];
+      questionText.textContent = q.question;
+      optionsContainer.innerHTML = "";
+      
+      q.options.forEach(opt => {
+        const btn = document.createElement("button");
+        btn.classList.add("btn", "btn-outline", "quiz-option");
+        btn.textContent = opt;
+        btn.onclick = () => selectOption();
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function selectOption() {
+      currentQuestion++;
+      if (currentQuestion < quizData.length) {
+        loadQuestion();
+      } else {
+        quizBlock.style.display = "none";
+        quizResult.style.display = "block";
+      }
+    }
+
+    loadQuestion();
+  </script>
+</body>
+</html>
